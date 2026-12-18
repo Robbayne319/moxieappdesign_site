@@ -100,6 +100,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .plan.pro{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
 .plan .name{font-family:var(--display);font-weight:800;font-size:40px;text-transform:uppercase;line-height:1}
 .plan .who{color:var(--muted);font-size:15px}
+.plan .price{font-family:var(--num);font-weight:700;font-size:22px;letter-spacing:.5px;color:var(--ink)}
 
 /* roles */
 .roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
